@@ -1,0 +1,36 @@
+name: ASN 资料更正 / ASN data correction
+description: 指出 ASN 记录中的错误并提供来源。 Report a record error with a public source.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公开 Issue 会显示在本仓库，处理结果也会回复在这里。请勿粘贴个人联系方式或官网更正管理码。
+        This issue and its review are public. Keep personal contact details and website management codes private.
+  - type: input
+    id: asn
+    attributes:
+      label: 自治系统号 / ASN
+      placeholder: AS13335
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: 出错的字段 / Affected field
+      placeholder: 显示名称 / Display name
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 当前记录与建议更正 / Current and proposed values
+      description: 说明页面显示了什么，以及应如何修改。 What does ASNBase show, and what should it show?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开证据 / Public evidence
+      description: 附上能核验建议值的网址。 Link to a source that supports the change.
+    validations:
+      required: true
