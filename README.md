@@ -4,7 +4,7 @@
 
 ## English
 
-This is the public editing and corrections repository for ASNBase, a free, ad-free community encyclopedia of Internet networks. We verify who operates an ASN and investigate which services it provides using routing observations and operator records. [Look up a network](https://asnbase.com/) · [About ASNBase](https://asnbase.com/about)
+This is the public editing and corrections repository for ASNBase, a free community encyclopedia of Internet networks. We verify who operates an ASN and investigate which services it provides using routing observations and operator records. [Look up a network](https://asnbase.com/) · [About ASNBase](https://asnbase.com/about)
 
 ### Suggest an edit
 
@@ -16,7 +16,7 @@ Include the **ASN, field, current value, proposed value and a public source**. G
 
 ## 简体中文
 
-这里是 ASNBase 的公开编辑与纠错仓库。ASNBase 是一本由社区共同维护的公益网络百科。我们核验每个 ASN 的运营主体，结合路由观测和运营方资料，解释它承载的服务。项目免费开放，不投放广告。[查询条目](https://asnbase.com/) · [关于我们](https://asnbase.com/about)
+这里是 ASNBase 的公开编辑与纠错仓库。ASNBase 是一本由社区共同维护的公益网络百科。我们核验每个 ASN 的运营主体，结合路由观测和运营方资料，解释它承载的服务。项目免费开放。[查询条目](https://asnbase.com/) · [关于我们](https://asnbase.com/about)
 
 ### 提交一条有依据的编辑
 
