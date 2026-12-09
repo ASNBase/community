@@ -1,16 +1,27 @@
-# ASNBase 社区
+# ASNBase Community
 
-ASNBase 是一个免费、无广告的互联网基础数据公益项目。每个自治系统号（ASN）背后都有一个网络。我们整理注册记录、路由观测和运营方发布的资料，让读者能查到网络由谁运营、宣告了哪些 IP 地址，以及每条信息的出处。[访问 ASNBase](https://asnbase.com/)
+[English](#english) · [简体中文](#简体中文)
 
-## 提交 ASN 资料更正
+## English
 
-如果发现错误，请写明 ASN、出错的字段、页面当前显示的内容和建议值，并附上可公开核验的来源，例如运营方官网、PeeringDB 或注册局记录。
+This is the public editing and corrections repository for ASNBase, a free, ad-free community encyclopedia of Internet networks. We verify who operates an ASN and investigate which services it provides using routing observations and operator records. [Look up a network](https://asnbase.com/) · [About ASNBase](https://asnbase.com/about)
 
-- **GitHub** 在本仓库的 Issues 中选择「ASN 资料更正」。维护者会在同一条 Issue 里核对证据并说明结果。Issue 内容公开，请只附可以公开的资料。[填写纠错表单](https://github.com/ASNBase/community/issues/new?template=asn-correction.yml)
-- **官网** 在对应 ASN 页选择「提交更正」，也可以从资料更正页填写表单，无需 GitHub 账号。保存提交编号以便查询进度，管理码由自己保管。[官网资料更正](https://asnbase.com/corrections)
+### Suggest an edit
 
-如果问题涉及注册信息，请附上注册局的记录，让维护者能区分 ASNBase 的显示错误与上游登记差异。
+Include the **ASN, field, current value, proposed value and a public source**. Give the date of the source when possible. For an address correction, tell us whether the source identifies a registered office, a contact address or a service location. For a service label, specify which prefixes the evidence covers.
 
-## Report a correction
+- **Discuss publicly on GitHub.** Attach public information only. Maintainers use the same issue to review the evidence and record the outcome. [Open a correction issue](https://github.com/ASNBase/community/issues/new?template=asn-correction.yml)
+- **Submit on ASNBase.** Start from an ASN entry or the corrections page. Keep the submission number to track the outcome and keep your management code private. [Website corrections](https://asnbase.com/corrections)
+- **Request an operator claim.** Provide the ASN, the operator’s domain and a public record linking them. Contact the project directly about verification material that requires private handling. [Operator claims and contact](https://asnbase.com/about#participate)
 
-ASNBase is a free, ad-free public resource for understanding the networks behind autonomous system numbers. To report an error, open an issue here and include the ASN, affected field, current value, suggested change and a public source. Follow the issue for the outcome. You can also submit directly on ASNBase and track your report with the correction ID. [Open a GitHub issue](https://github.com/ASNBase/community/issues/new?template=asn-correction.yml) · [Website corrections](https://asnbase.com/corrections)
+## 简体中文
+
+这里是 ASNBase 的公开编辑与纠错仓库。ASNBase 是一本由社区共同维护的公益网络百科。我们核验每个 ASN 的运营主体，结合路由观测和运营方资料，解释它承载的服务。项目免费开放，不投放广告。[查询条目](https://asnbase.com/) · [关于我们](https://asnbase.com/about)
+
+### 提交一条有依据的编辑
+
+请写明 **ASN、要改的字段、当前内容、建议内容和公开来源**。最好附上资料日期。如果你发现的是地址问题，请说明来源描述的是登记地、通信地址还是服务地点。如果建议修改网络用途，请说明证据适用于整个 ASN 还是某段 IP 地址。
+
+- **在 GitHub 公开讨论。** 请只附可公开的信息，后续核对和处理结果会记录在同一条 Issue 中。[填写 ASN 更正表单](https://github.com/ASNBase/community/issues/new?template=asn-correction.yml)
+- **在官网提交。** 从对应 ASN 条目或资料更正页提交，保存提交编号以便查询进度，管理码请自行保管。[官网资料更正](https://asnbase.com/corrections)
+- **申请运营方认领。** 网络运营者可以提供 ASN、域名及双方关联的公开记录，申请核验运营身份。用于身份核验的非公开材料请通过联系邮箱沟通。[认领与联系方式](https://asnbase.com/about#participate)
